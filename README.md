@@ -24,3 +24,17 @@
 ### Коммит:
 ```bash
 git commit -m "init: a basic FastAPI application with a root route"
+
+## Задание 2: Эндпоинт с path и query параметрами
+
+**Что сделано:**
+- Добавлен эндпоинт `GET /items/{item_id}` с обязательным path-параметром `item_id` (int) и необязательным query-параметром `q` (str).
+
+**Скриншот:**
+
+**Проверка в браузере (`/items/42?q=test`):**
+![JSON-ответ](images/04_item.png)
+
+**Коммит:**
+```bash
+git commit -m "feat: add /items/{item_id} endpoint with query parameter"
