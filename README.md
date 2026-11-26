@@ -38,3 +38,8 @@ git commit -m "init: a basic FastAPI application with a root route"
 **Коммит:**
 ```bash
 git commit -m "feat: add /items/{item_id} endpoint with query parameter"
+
+## Задание 3: Модель Pydantic и POST-запрос
+
+**Скриншот:**
+![Swagger POST](images/05_post.png)
