@@ -43,3 +43,19 @@ git commit -m "feat: add /items/{item_id} endpoint with query parameter"
 
 **Скриншот:**
 ![Swagger POST](images/05_post.png)
+
+## Задание 4: Вынос маршрутов в APIRouter
+
+**Что сделано:**
+- Создана директория `app/routers/`.
+- Все эндпоинты для товаров (`GET /items/{item_id}`, `POST /items/`) перенесены в `app/routers/items.py` с использованием `APIRouter`.
+- Роутер подключен в главном файле приложения через `app.include_router()`.
+
+**Скриншот:**
+
+**Swagger UI с группой "items":**
+![Swagger Items](images/06_router.png)
+
+**Коммит:**
+```bash
+git commit -m "refactor: move items routes to separate APIRouter"
