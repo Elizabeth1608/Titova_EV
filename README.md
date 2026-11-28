@@ -116,3 +116,21 @@ git commit -m "feat: error handling and improved documentation"
 **Коммит:**
 ```bash
 git commit -m "feat: add PUT endpoint for updating items with uniqueness validation"
+
+## Задание 8: Логирование
+
+**Что сделано:**
+- Создан модуль `app/logger.py` с настройкой логирования (консоль + файл `logs/app.log`).
+- В эндпоинты `GET /items/{item_id}`, `POST /items/`, `PUT /items/{item_id}` добавлены записи `INFO` и `WARNING`.
+
+**Скриншоты:**
+
+**1. Логи в консоли при запросе товара:**
+![Console Logs](images/12_console_logs.png)
+
+**2. Файл `logs/app.log`:**
+![Log File](images/13_log_file.png)
+
+**Коммит:**
+```bash
+git commit -m "feat: add logging for item endpoints"
