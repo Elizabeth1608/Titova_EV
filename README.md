@@ -77,3 +77,23 @@ git commit -m "refactor: move items routes to separate APIRouter"
 **Коммит:**
 ```bash
 git commit -m "feat: add configuration via Pydantic Settings"
+
+## Задание 6: Обработка ошибок и улучшение документации
+
+**Что сделано:**
+- Добавлена имитация БД (`fake_db`) и обработка 404 через `HTTPException`.
+- Параметры `item_id` и `q` описаны через `Path` и `Query`.
+- В модели `Item` поля описаны через `Field` (с примерами).
+- В `main.py` добавлены метаданные (title, description, version, contact).
+
+**Скриншоты:**
+
+**1. Ошибка 404 при запросе несуществующего товара:**
+![404 Error](images/08_404.png)
+
+**2. Swagger UI с описаниями полей:**
+![Swagger Docs](images/09_docs_info.png)
+
+**Коммит:**
+```bash
+git commit -m "feat: error handling and improved documentation"
