@@ -4,9 +4,16 @@ from app.routers.items import router as items_router
 
 settings = Settings()
 
-app = FastAPI(title=settings.app_name)
+app = FastAPI(
+    title=settings.app_name,
+    description="Лабораторная работа по FastAPI",
+    version="1.0.0",
+    contact={
+        "name": "Студент",
+        "email": settings.admin_email,
+    }
+)
 
-# Подключаем роутер для товаров
 app.include_router(items_router)
 
 @app.get("/")
