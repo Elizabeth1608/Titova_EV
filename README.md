@@ -97,3 +97,22 @@ git commit -m "feat: add configuration via Pydantic Settings"
 **Коммит:**
 ```bash
 git commit -m "feat: error handling and improved documentation"
+
+## Задание 7: Самостоятельная работа
+
+**Что сделано:**
+- Добавлен эндпоинт `PUT /items/{item_id}` для обновления товара.
+- Реализована проверка существования товара (404).
+- Реализована валидация уникальности имени товара (400, если имя уже занято другим товаром).
+
+**Скриншоты:**
+
+**1. Swagger UI с PUT-запросом:**
+![PUT Endpoint](images/10_put.png)
+
+**2. Ошибка 404 при обновлении несуществующего товара:**
+![PUT 404](images/11_put_404.png)
+
+**Коммит:**
+```bash
+git commit -m "feat: add PUT endpoint for updating items with uniqueness validation"
