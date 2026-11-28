@@ -23,3 +23,24 @@ def read_item(
 @router.post("/")
 def create_item(item: Item):
     return item
+
+@router.put("/{item_id}", response_model=Item)
+def update_item(
+    item_id: int = Path(..., title="ID товара", ge=1),
+    item: Item = None
+):
+    # 1. Проверка существования товара
+    if item_id not in fake_db:
+        raise HTTPException(status_code=404, detail="Item not found")
+    
+    # 2. Проверка на уникальность имени
+    for existing_id, existing_item in fake_db.items():
+        if existing_id != item_id and existing_item["name"] == item.name:
+            raise HTTPException(
+                status_code=400,
+                detail=f"Item with name '{item.name}' already exists"
+            )
+    
+    # 3. Обновление
+    fake_db[item_id] = item.dict()
+    return item
