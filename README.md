@@ -59,3 +59,21 @@ git commit -m "feat: add /items/{item_id} endpoint with query parameter"
 **Коммит:**
 ```bash
 git commit -m "refactor: move items routes to separate APIRouter"
+
+## Задание 5: Конфигурация через Pydantic Settings
+
+**Что сделано:**
+- Установлен `pydantic-settings`.
+- Создан `app/config.py` с классом `Settings`.
+- Создан файл `.env` (добавлен в `.gitignore`).
+- В `main.py` заголовок приложения берётся из настроек.
+- Добавлен эндпоинт `GET /info`, возвращающий настройки.
+
+**Скриншот:**
+
+**Результат запроса `/info` (items_per_page = 20 из .env):**
+![Info endpoint](images/07_info.png)
+
+**Коммит:**
+```bash
+git commit -m "feat: add configuration via Pydantic Settings"
